@@ -1,4 +1,4 @@
-Welcome to the LightningStorage wiki!
+Welcome to the StorageManager wiki!
 
 [How to setup](https://github.com/Zeanon/StorageManager/wiki/How-to-setup)
 
