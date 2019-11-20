@@ -7,8 +7,9 @@
 
  ## Syntax
  Comments: You simply write a comment by using #, a comment has to be in it's own line, whereas the indentation does not matter.
- ```Jave
+ ```Java
  #This is a comment
+ # This as well
  ```
 
  key-value-pair: key = value
@@ -29,6 +30,12 @@
      - key2
  ]
  ```
+ Pairs:
+ ```Java
+ pair = ["key" "value"]
+ ```
+ Note the missing comma and the quotation marks.
+ <br>
  Indentation does not matter, just the opener and closer chars matter.
  <br>
  <br>Example:
