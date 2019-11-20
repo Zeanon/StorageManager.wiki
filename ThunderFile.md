@@ -32,9 +32,8 @@
  ```
  Pairs:
  ```Java
- pair = ["key" "value"]
+ pair = [key : value]
  ```
- Note the missing comma and the quotation marks.
  <br>
  Indentation does not matter, just the opener and closer chars matter.
  <br>
