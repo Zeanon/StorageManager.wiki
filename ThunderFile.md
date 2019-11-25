@@ -36,18 +36,3 @@
  ```
  <br>
  Indentation does not matter, just the opener and closer chars matter.
- <br>
- <br>Example:
- ```Java
- # This is an example file
- here is {
-     a nested {
-         key = value
-         list = [value1, value2]
-         another list = [
-             - another value1
-             - another value2
-         ]
-     }
- }
- ```
