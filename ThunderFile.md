@@ -36,3 +36,19 @@
  ```
  <br>
  Indentation does not matter, just the opener and closer chars matter.
+ <br>
+
+ ## Example
+ ```Java
+ # This is an example File
+ key = value
+ key2 {
+   pair = [pairkey : pairvalue]
+   list1 = [entry1, entry2, entry3]
+   list2 = [
+     - entry 1
+     - entry 2
+     - entry 3
+   ]
+ }
+```
