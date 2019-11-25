@@ -2,6 +2,7 @@
 
 ## Introduction
  ThunderFile is a File-Type developed by Zeanon, it aims to delivergood performance, while being very readable for humans and easy to utilize.
+ <br>It is greatly advised to use bigMap(true) on the builder when using huge files, so that the data gets cashed in a way that is more optimized for a huge amount of entries.
  <br>To get Syntax Highlighting for it in Notepad++ just import the custom language located in the libs folder in the Project.
  <br>
 
