@@ -6,15 +6,17 @@
 ThunderFile thunder = StorageManager.thunderFile(file).create();
 ```
 This would be the most rudimentary way of creating a usable File-Object.
-<br>You can use <code>create()</code> as follows:
+<br><code>thunderFile</code> as follows:
 ```Java
-create(File file)
-create(Path file)
-create(String name)
-create(String directory, String name)
-create(File directory, String name)
-create(Path directory, String name)
+thunderFile(File file)
+thunderFile(Path file)
+thunderFile(String name)
+thunderFile(String directory, String name)
+thunderFile(File directory, String name)
+thunderFile(Path directory, String name)
 ```
+<code>jsonFile()</code>, <code>tomlFile()</code> and so on is used in the same manner.
+<br>
 If you only give the name, the file will be created relative to the folder the program is in.
 <br>
 <br>
