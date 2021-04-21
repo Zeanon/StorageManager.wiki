@@ -5,7 +5,7 @@ Json is quite common file type for configuration/storage files, it is rather fas
 <br>
 <br>
 ## Yaml
-Yaml is not as fast as Json but way easier to read, which is why Most minecraft plugins rely on it as their configuration file (mostly <code>config.yml</code>).
+Yaml is not as fast as Json but way easier to read, which is why a lot of programs rely on it as their config files (mostly <code>config.yml</code>).
 <br>
 <br>
 ## Toml
